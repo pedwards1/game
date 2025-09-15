@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link's Awakening Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui">
+            <div id="healthBar">
+                <span>Health: </span>
+                <div id="hearts"></div>
+            </div>
+            <div id="inventory">
+                <div id="itemA" class="item-slot">A: Empty</div>
+                <div id="itemB" class="item-slot">B: Empty</div>
+            </div>
+            <div id="gameInfo">
+                <div id="location">Koholint Island</div>
+                <div id="instruments">Instruments: 0/8</div>
+            </div>
+        </div>
+    </div>
+    <div id="instructions">
+        <h3>Controls:</h3>
+        <p>Arrow Keys or WASD: Move</p>
+        <p>Space: Use Item A</p>
+        <p>Enter: Use Item B</p>
+        <p>E: Interact</p>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
